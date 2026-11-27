@@ -13,7 +13,7 @@ set -uo pipefail
 
 MAX_CHARS=8000
 FOOTER='---
-🤖 automated reply from the repo bot. A human maintainer reads everything. Ping me in any comment with `@artex-bot`.'
+ automated reply from the repo bot. A human maintainer reads everything. Ping me in any comment with `@artex-bot`.'
 
 log() { echo "[bot] $*"; }
 
